@@ -54,9 +54,13 @@ h2{font-size:clamp(28px,5vw,42px)}
 .pillar-accent p{color:#fff}
 @media(min-width:720px){.pillars{grid-template-columns:repeat(3,1fr)}}
 
+.review-heading{text-align:center}
 .review-blurb{max-width:760px;margin:12px 0 0;font-size:18px;color:var(--body)}
 
 /* roadmap */
+.roadmap-columns{display:grid;gap:24px;align-items:center}
+@media(min-width:760px){.roadmap-columns{grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:32px}}
+.roadmap-info{min-width:0}
 .roadmap-heading{margin:0;text-align:center;font-size:clamp(22px,4vw,30px)}
 .roadmap{display:block;width:min(100%,360px);height:auto;margin:8px auto 0}
 .roadmap-line{stroke:var(--line);stroke-width:4;stroke-linecap:round}
@@ -64,7 +68,7 @@ h2{font-size:clamp(28px,5vw,42px)}
 .roadmap-center{fill:#fff}
 .roadmap-label{fill:var(--ink);font-family:var(--sans);font-size:15px;font-weight:700;text-anchor:middle}
 .roadmap-caption{max-width:620px;margin:6px auto 0;text-align:center;font-size:15px;color:var(--body)}
-.roadmap-cta{max-width:620px;margin:24px auto 0;text-align:center}
+.roadmap-cta{max-width:620px;margin:0 auto;text-align:center;padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
 .roadmap-cta h3{margin:0;color:var(--ink);font-family:var(--serif);font-size:24px}
 .roadmap-cta p{margin:8px 0 16px}
 .email-button{display:inline-block;padding:12px 22px;border-radius:6px;background:var(--accent);color:#fff;font-size:16px;font-weight:700;text-decoration:none}
@@ -120,38 +124,42 @@ body.hl .mf{background:rgba(187,38,73,.14);outline:1px dashed var(--accent);outl
 
     <!-- 2. REVIEW -->
     <section class="section" id="review" aria-labelledby="h1">
-      <h2 id="h1">Our goal</h2>
+      <h2 id="h1" class="review-heading">Our goal</h2>
       <p class="review-blurb">We are looking to cut 35–50% of the time spent on the admin work, leaving more time for revenue optimization and business scaling. We will provide a clear workflow map for you and your team to follow, find and reduce the bottlenecks that hinder your process, and automate internal operations keeping your company's goals at the center focus of it all.</p>
     </section>
 
     <!-- 3. ROADMAP -->
     <section class="section" id="execute" aria-label="Roadmap">
-      <h2 class="roadmap-heading">Making information convenient and operations efficient</h2>
-      <svg class="roadmap" viewBox="0 0 360 92" role="img" aria-labelledby="roadmap-title roadmap-desc">
-        <title id="roadmap-title">Propose, Review, Execute</title>
-        <desc id="roadmap-desc">Three connected checkpoints showing the steps of working with Thinkify.</desc>
-        <line class="roadmap-line" x1="44" y1="28" x2="316" y2="28"></line>
-        <g>
-          <circle class="roadmap-stop" cx="44" cy="28" r="13"></circle>
-          <circle class="roadmap-center" cx="44" cy="28" r="4"></circle>
-          <text class="roadmap-label" x="44" y="76">Propose</text>
-        </g>
-        <g>
-          <circle class="roadmap-stop" cx="180" cy="28" r="13"></circle>
-          <circle class="roadmap-center" cx="180" cy="28" r="4"></circle>
-          <text class="roadmap-label" x="180" y="76">Review</text>
-        </g>
-        <g>
-          <circle class="roadmap-stop" cx="316" cy="28" r="13"></circle>
-          <circle class="roadmap-center" cx="316" cy="28" r="4"></circle>
-          <text class="roadmap-label" x="316" y="76">Execute</text>
-        </g>
-      </svg>
-      <p class="roadmap-caption">Throughout every step we will be there with IT management services to make sure your system doesn’t limit your business ambitions.</p>
-      <div class="roadmap-cta">
-        <h3>Ready to take the next step?</h3>
-        <p>You’ve seen our proposal and reviewed our approach. Now, email our sales team to schedule a consultation today.</p>
-        <a class="email-button" href="mailto:sales@thinkifylabs.com?subject=Schedule%20a%20consultation">Email sales@thinkifylabs.com</a>
+      <div class="roadmap-columns">
+        <div class="roadmap-info">
+          <h2 class="roadmap-heading">Making information convenient and operations efficient</h2>
+          <svg class="roadmap" viewBox="0 0 360 92" role="img" aria-labelledby="roadmap-title roadmap-desc">
+            <title id="roadmap-title">Propose, Review, Execute</title>
+            <desc id="roadmap-desc">Three connected checkpoints showing the steps of working with Thinkify.</desc>
+            <line class="roadmap-line" x1="44" y1="28" x2="316" y2="28"></line>
+            <g>
+              <circle class="roadmap-stop" cx="44" cy="28" r="13"></circle>
+              <circle class="roadmap-center" cx="44" cy="28" r="4"></circle>
+              <text class="roadmap-label" x="44" y="76">Propose</text>
+            </g>
+            <g>
+              <circle class="roadmap-stop" cx="180" cy="28" r="13"></circle>
+              <circle class="roadmap-center" cx="180" cy="28" r="4"></circle>
+              <text class="roadmap-label" x="180" y="76">Review</text>
+            </g>
+            <g>
+              <circle class="roadmap-stop" cx="316" cy="28" r="13"></circle>
+              <circle class="roadmap-center" cx="316" cy="28" r="4"></circle>
+              <text class="roadmap-label" x="316" y="76">Execute</text>
+            </g>
+          </svg>
+          <p class="roadmap-caption">Throughout every step we will be there with IT management services to make sure your system doesn’t limit your business ambitions.</p>
+        </div>
+        <div class="roadmap-cta">
+          <h3>Ready to take the next step?</h3>
+          <p>You’ve seen our proposal and reviewed our approach. Now, email our sales team to schedule a consultation today.</p>
+          <a class="email-button" href="mailto:sales@thinkifylabs.com?subject=Schedule%20a%20consultation">Email sales@thinkifylabs.com</a>
+        </div>
       </div>
     </section>
 
