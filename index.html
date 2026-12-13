@@ -56,33 +56,14 @@ h2{font-size:clamp(28px,5vw,42px)}
 .pillar-accent p{color:#fff}
 @media(min-width:720px){.pillars{grid-template-columns:repeat(3,1fr)}}
 
-.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:26px}
-.btn{background:var(--accent);color:#fff;border:0;border-radius:6px;padding:14px 26px;font-size:17px;font-weight:700;text-decoration:none;display:inline-block;min-height:48px}
-.btn:hover{background:var(--accent-dark)}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.ghost:hover{border-color:var(--ink);background:var(--panel)}
-.link{background:none;border:0;color:var(--body);font-size:15px;text-decoration:underline;padding:8px 4px}
-
 .review-blurb{max-width:760px;margin:12px 0 0;font-size:18px;color:var(--body)}
 
-/* execute */
-.grid2{display:grid;gap:18px;margin-top:22px;grid-template-columns:1fr}
-@media(min-width:760px){.grid2{grid-template-columns:.9fr 1.1fr}}
-.goal{background:var(--char);color:#fff;border-radius:6px;padding:22px 20px;display:flex;flex-direction:column;justify-content:center}
-.goal .big{font-family:var(--serif);font-size:clamp(52px,10vw,76px);font-weight:700;line-height:1;color:#fff}
-.goal p{margin:10px 0 0;color:#E4E4E7;font-size:17px}
-.goal sup{color:#BFBFBF}
-.consult{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px}
-.consult h3{margin:0 0 10px;color:var(--ink);font-family:var(--serif);font-size:22px}
-.consult ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.consult li{display:flex;gap:12px;font-size:16px;color:var(--body)}
-.consult li b{color:var(--ink)}
-.consult li::before{content:"";flex:0 0 8px;height:8px;border-radius:50%;background:var(--quiet);margin-top:9px}
-.keep{margin:12px 0 0;color:var(--ink);font-weight:700;font-size:15px}
-.fn{margin:12px 0 0;font-size:13.5px;color:var(--body);max-width:760px}
-.mail{margin-top:14px;color:var(--ink);font-size:16px;word-break:break-word}
-.mail small{display:block;color:var(--quiet);font-size:13.5px}
-.it{margin:12px 0 0;font-size:14.5px;color:var(--body)}
+/* roadmap */
+.roadmap{display:block;width:min(100%,360px);height:auto;margin:8px auto 0}
+.roadmap-line{stroke:var(--line);stroke-width:4;stroke-linecap:round}
+.roadmap-stop{fill:var(--accent)}
+.roadmap-center{fill:#fff}
+.roadmap-label{fill:var(--ink);font-family:var(--sans);font-size:15px;font-weight:700;text-anchor:middle}
 
 /* footer, like the deck */
 .foot{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding:12px 0;font-size:12.5px;color:var(--quiet)}
@@ -150,34 +131,28 @@ body.hl .mf{background:rgba(187,38,73,.14);outline:1px dashed var(--accent);outl
       <p class="review-blurb">We are looking to cut 35–50% of the time spent on the admin work, leaving more time for revenue optimization and business scaling. We will provide a clear workflow map for you and your team to follow, find and reduce the bottlenecks that hinder your process, and automate internal operations keeping your company's goals at the center focus of it all.</p>
     </section>
 
-    <!-- 3. EXECUTE -->
-    <section class="section" id="execute" aria-labelledby="h2">
-      <p class="kicker">3. Execute</p>
-      <h2 id="h2">Take back the admin time.</h2>
-      <div class="grid2">
-        <div class="goal">
-          <div class="big">35–50%<sup>*</sup></div>
-          <p>Our goal is to cut 35–50% of the time spent on the admin work we automate.</p>
-        </div>
-        <div class="consult">
-          <h3>A free 30-minute consultation</h3>
-          <ul>
-            <li><span><b>A workflow map</b> of how a quote becomes a job and a job becomes an invoice at your company, on one page.</span></li>
-            <li><span><b>Immediate advice</b> on the three changes that would save the most time.</span></li>
-            <li><span><b>Guidance on building a quote</b> around your business needs.</span></li>
-          </ul>
-          <p class="keep">Yours to keep either way.</p>
-        </div>
-      </div>
-      <p class="fn"><sup>*</sup> A target, not a guarantee. Results depend on your current workflows and how much of the work can be automated. We show our assumptions in the consultation.</p>
-      <div class="actions">
-        <a class="btn" id="mailto" href="#">Execute: email Mike</a>
-        <button class="btn ghost" id="copy" type="button">Copy email address</button>
-      </div>
-      <p class="mail"><b>mike@thinkifylabs.com</b> · expect a reply within 1 business day
-        <small>Subject: <span id="subj">Process review [TL-LI]</span> <button class="link" id="copysubj" type="button" style="padding:0 4px;font-size:13px">Copy subject</button></small></p>
-      <p class="fn" id="inapp" style="display:none"><b>Opened inside LinkedIn?</b> If the email button doesn't open your mail app, tap "Copy email address" and "Copy subject", then write to Mike from your mail app.</p>
-      <p class="it">Thinkify also provides day-to-day managed IT support, so leaving an old server doesn't mean adding another vendor.</p>
+    <!-- 3. ROADMAP -->
+    <section class="section" id="execute" aria-label="Roadmap">
+      <svg class="roadmap" viewBox="0 0 360 92" role="img" aria-labelledby="roadmap-title roadmap-desc">
+        <title id="roadmap-title">Propose, Design, Execute</title>
+        <desc id="roadmap-desc">Three connected checkpoints showing the steps of working with Thinkify.</desc>
+        <line class="roadmap-line" x1="44" y1="28" x2="316" y2="28"></line>
+        <g>
+          <circle class="roadmap-stop" cx="44" cy="28" r="13"></circle>
+          <circle class="roadmap-center" cx="44" cy="28" r="4"></circle>
+          <text class="roadmap-label" x="44" y="76">Propose</text>
+        </g>
+        <g>
+          <circle class="roadmap-stop" cx="180" cy="28" r="13"></circle>
+          <circle class="roadmap-center" cx="180" cy="28" r="4"></circle>
+          <text class="roadmap-label" x="180" y="76">Design</text>
+        </g>
+        <g>
+          <circle class="roadmap-stop" cx="316" cy="28" r="13"></circle>
+          <circle class="roadmap-center" cx="316" cy="28" r="4"></circle>
+          <text class="roadmap-label" x="316" y="76">Execute</text>
+        </g>
+      </svg>
     </section>
 
   </div>
@@ -196,25 +171,8 @@ body.hl .mf{background:rgba(187,38,73,.14);outline:1px dashed var(--accent);outl
 
 <script>
 (function(){
-  var SUBJECT="Process review [TL-LI]";
   var $=function(i){return document.getElementById(i)};
-  function links(){
-    var body="Hi Mike,\n\nI'd like to set up the free 30-minute consultation.\n\nName:\nCompany:\nTimes that could work:\n- \n- \n\nThanks";
-    var h="mailto:mike@thinkifylabs.com?subject="+encodeURIComponent(SUBJECT)+"&body="+encodeURIComponent(body);
-    $("mailto").href=h;
-    $("optout").href="mailto:mike@thinkifylabs.com?subject="+encodeURIComponent("Opt out")+"&body="+encodeURIComponent("Please stop contacting me.");
-    if(/LinkedInApp/i.test(navigator.userAgent))$("inapp").style.display="block";
-  }
-  function copyText(t,btn){
-    var o=btn.textContent;
-    function ok(){btn.textContent="Copied";setTimeout(function(){btn.textContent=o},1800)}
-    function fb(){var x=document.createElement("textarea");x.value=t;x.style.cssText="position:fixed;opacity:0";document.body.appendChild(x);x.select();
-      try{document.execCommand("copy");ok()}catch(e){btn.textContent="Copy: "+t}document.body.removeChild(x)}
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else{fb()}
-  }
-  $("copy").addEventListener("click",function(){copyText("mike@thinkifylabs.com",this)});
-  $("copysubj").addEventListener("click",function(){copyText(SUBJECT,this)});
-  links();
+  $("optout").href="mailto:mike@thinkifylabs.com?subject="+encodeURIComponent("Opt out")+"&body="+encodeURIComponent("Please stop contacting me.");
 })();
 </script>
 </body>
