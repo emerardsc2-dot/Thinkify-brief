@@ -67,6 +67,7 @@ h2{font-size:clamp(28px,5vw,42px)}
 .roadmap-stop{fill:var(--accent)}
 .roadmap-center{fill:#fff}
 .roadmap-label{fill:var(--ink);font-family:var(--sans);font-size:15px;font-weight:700;text-anchor:middle}
+.roadmap-detail{fill:var(--body);font-family:var(--sans);font-size:13px;text-anchor:middle}
 .roadmap-caption{max-width:620px;margin:6px auto 0;text-align:center;font-size:15px;color:var(--body)}
 .roadmap-cta{max-width:620px;margin:0 auto;text-align:center;padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
 .roadmap-cta h3{margin:0;color:var(--ink);font-family:var(--serif);font-size:24px}
@@ -134,24 +135,27 @@ body.hl .mf{background:rgba(187,38,73,.14);outline:1px dashed var(--accent);outl
       <div class="roadmap-columns">
         <div class="roadmap-info">
           <h2 class="roadmap-heading">Making information convenient and operations efficient</h2>
-          <svg class="roadmap" viewBox="0 0 360 92" role="img" aria-labelledby="roadmap-title roadmap-desc">
+          <svg class="roadmap" viewBox="0 0 360 106" role="img" aria-labelledby="roadmap-title roadmap-desc">
             <title id="roadmap-title">Propose, Review, Execute</title>
-            <desc id="roadmap-desc">Three connected checkpoints showing the steps of working with Thinkify.</desc>
+            <desc id="roadmap-desc">Propose a plan, review the information, and execute a decision.</desc>
             <line class="roadmap-line" x1="44" y1="28" x2="316" y2="28"></line>
             <g>
               <circle class="roadmap-stop" cx="44" cy="28" r="13"></circle>
               <circle class="roadmap-center" cx="44" cy="28" r="4"></circle>
-              <text class="roadmap-label" x="44" y="76">Propose</text>
+              <text class="roadmap-label" x="44" y="70">Propose</text>
+              <text class="roadmap-detail" x="44" y="92">a plan</text>
             </g>
             <g>
               <circle class="roadmap-stop" cx="180" cy="28" r="13"></circle>
               <circle class="roadmap-center" cx="180" cy="28" r="4"></circle>
-              <text class="roadmap-label" x="180" y="76">Review</text>
+              <text class="roadmap-label" x="180" y="70">Review</text>
+              <text class="roadmap-detail" x="180" y="92">the information</text>
             </g>
             <g>
               <circle class="roadmap-stop" cx="316" cy="28" r="13"></circle>
               <circle class="roadmap-center" cx="316" cy="28" r="4"></circle>
-              <text class="roadmap-label" x="316" y="76">Execute</text>
+              <text class="roadmap-label" x="316" y="70">Execute</text>
+              <text class="roadmap-detail" x="316" y="92">a decision</text>
             </g>
           </svg>
           <p class="roadmap-caption">Throughout every step we will be there with IT management services to make sure your system doesn’t limit your business ambitions.</p>
